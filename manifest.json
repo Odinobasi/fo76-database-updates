@@ -9,10 +9,10 @@
   "size": 1966273
  },
  "app": {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "010fd372f57f25e5eed046669e00295d3bde84f47ada3895303d8b780f950f58",
-  "size": 2488162,
-  "notes": "Add custom Vault-Tec 76 app icon to executable, taskbar, and window title bar"
+  "sha256": "55b4a87cf9f04206db7ecc7590c4fa48b86b7c71f05d142955e63c10cf1fc25f",
+  "size": 2489358,
+  "notes": "Fix status bar staying stuck on Verifying RSA-SHA256 signature after update check finishes"
  }
 }
