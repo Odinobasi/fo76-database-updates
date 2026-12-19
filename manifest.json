@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.18.2058",
- "lastUpdated": "2026-12-18 08:58 PM ET",
+ "dataVersion": "2026.12.18.2140",
+ "lastUpdated": "2026-12-18 09:40 PM ET",
  "patch": "Update 72: World Pets (Dec 2026) \u2014 Season 27: You're S.P.E.C.I.A.L.",
  "data": {
   "url": "fo76_data.json",
-  "sha256": "b4fbf4862d105f60692a29f7b17336e9079ba9964dda423e371f52416c49a339",
-  "size": 1912028
+  "sha256": "7a2b6b89acac1be23b057c1c8cbbb285663272c2d8d3db92aa3c856f62db2301",
+  "size": 1966273
  },
  "app": {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "ddf079e280a61c9ac1d11d18011adbe325aad5b12e7c98ab6be3b778959d1c35",
-  "size": 1744928,
-  "notes": "v1.2.0 Live Embedded Map (Edge WebView2): Loads fo76map.com live inside the Appalachia Map tab on Windows with one-click switching to Fallout Wiki Worldmap, Nuka Knights Maps, Duchess Flame, and Offline Pin Map (404), persistent WebView2 profile, and automatic offline/Wine fallback."
+  "sha256": "9ff4868c2d5fb3901b1073da9426b8f39bd5969f709f334297c83500fd9ea077",
+  "size": 1802296,
+  "notes": "v1.2.1 Locations & Challenge Overlays: collapsible Vault-Tec panel on the Appalachia Map tab with master/per-region ON/OFF toggles for fast-travel locations (All On / All Off, filter/jump) and per-challenge ON/OFF overlays for Daily & Weekly challenge item locations (All Dailies / All Weeklies / Clear All), drawn on both the Offline Pin Map and the live Jean Ropke FO76Map with Vault-Tec gold/green markers and popups; Show on Map focuses the live map. fo76_data.json now carries Jean Ropke coordinates on every pin, and the daily refresh updates map locations, new fast-travel locations and new regions automatically."
  }
 }
