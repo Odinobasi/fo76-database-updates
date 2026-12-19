@@ -9,10 +9,10 @@
   "size": 1966273
  },
  "app": {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "9ff4868c2d5fb3901b1073da9426b8f39bd5969f709f334297c83500fd9ea077",
-  "size": 1802296,
-  "notes": "v1.2.1 Locations & Challenge Overlays: collapsible Vault-Tec panel on the Appalachia Map tab with master/per-region ON/OFF toggles for fast-travel locations (All On / All Off, filter/jump) and per-challenge ON/OFF overlays for Daily & Weekly challenge item locations (All Dailies / All Weeklies / Clear All), drawn on both the Offline Pin Map and the live Jean Ropke FO76Map with Vault-Tec gold/green markers and popups; Show on Map focuses the live map. fo76_data.json now carries Jean Ropke coordinates on every pin, and the daily refresh updates map locations, new fast-travel locations and new regions automatically."
+  "sha256": "010fd372f57f25e5eed046669e00295d3bde84f47ada3895303d8b780f950f58",
+  "size": 2488162,
+  "notes": "Add custom Vault-Tec 76 app icon to executable, taskbar, and window title bar"
  }
 }
