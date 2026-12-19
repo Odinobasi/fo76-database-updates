@@ -1,18 +1,11 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.18.2140",
- "lastUpdated": "2026-12-18 09:40 PM ET",
+ "dataVersion": "2026.12.19.0919",
+ "lastUpdated": "2026-12-19 09:19 AM ET",
  "patch": "Update 72: World Pets (Dec 2026) \u2014 Season 27: You're S.P.E.C.I.A.L.",
  "data": {
   "url": "fo76_data.json",
-  "sha256": "7a2b6b89acac1be23b057c1c8cbbb285663272c2d8d3db92aa3c856f62db2301",
-  "size": 1966273
- },
- "app": {
-  "version": "1.2.4",
-  "url": "FO76_VaultTec_Database.zip",
-  "sha256": "e699d976016bd837c720c1afbf5f987c367b6bb18f1633eeb0111121c3f4a071",
-  "size": 2491605,
-  "notes": "Align weekly Nuke Codes neatly underneath each silo name (ALPHA, BRAVO, CHARLIE)"
+  "sha256": "346ba44ccb7f3b7100ed596c130061cbabfbfca3f775b97a5dffdb41d26a39e6",
+  "size": 1968866
  }
 }
