@@ -9,10 +9,10 @@
   "size": 1912028
  },
  "app": {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "c66849cf169be7dca319a29d64007dd8651a1e33c0017f7692f3d97d032e4faf",
-  "size": 1408325,
-  "notes": "v1.1.0 High-Detail Game Map Upgrade: 404 real Fast Travel locations across all 8 regions at exact game-world coordinates, organic biome topography, rivers, numbered highways, 12 Fallout vector map icons, per-area zoomed region maps, Nuka Knights & Duchess Flame source links, and optional local custom map image overlay."
+  "sha256": "ddf079e280a61c9ac1d11d18011adbe325aad5b12e7c98ab6be3b778959d1c35",
+  "size": 1744928,
+  "notes": "v1.2.0 Live Embedded Map (Edge WebView2): Loads fo76map.com live inside the Appalachia Map tab on Windows with one-click switching to Fallout Wiki Worldmap, Nuka Knights Maps, Duchess Flame, and Offline Pin Map (404), persistent WebView2 profile, and automatic offline/Wine fallback."
  }
 }
