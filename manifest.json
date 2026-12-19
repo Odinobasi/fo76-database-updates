@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.18.2040",
- "lastUpdated": "2026-12-18 08:40 PM ET",
+ "dataVersion": "2026.12.18.2058",
+ "lastUpdated": "2026-12-18 08:58 PM ET",
  "patch": "Update 72: World Pets (Dec 2026) \u2014 Season 27: You're S.P.E.C.I.A.L.",
  "data": {
   "url": "fo76_data.json",
-  "sha256": "d18c3934ad2a3a6f2004bef13b933e58b192e1400138eae7204987414c43bd31",
-  "size": 1772875
+  "sha256": "b4fbf4862d105f60692a29f7b17336e9079ba9964dda423e371f52416c49a339",
+  "size": 1912028
  },
  "app": {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "ac88d1f0870af57caea193c06e302fe0170969af58eb46e42e58d98a8083f88b",
-  "size": 1382882,
-  "notes": "Initial v1.0.0 release: Vault-Tec UI, 4,441 Fallout 76 items across 10 categories & 11 currencies, 8-region interactive Appalachia Map (89 pins), and live Daily & Weekly Challenges with Eastern Time reset clock & Top 5-8 locations."
+  "sha256": "c66849cf169be7dca319a29d64007dd8651a1e33c0017f7692f3d97d032e4faf",
+  "size": 1408325,
+  "notes": "v1.1.0 High-Detail Game Map Upgrade: 404 real Fast Travel locations across all 8 regions at exact game-world coordinates, organic biome topography, rivers, numbered highways, 12 Fallout vector map icons, per-area zoomed region maps, Nuka Knights & Duchess Flame source links, and optional local custom map image overlay."
  }
 }
