@@ -9,10 +9,10 @@
   "size": 1966273
  },
  "app": {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "55b4a87cf9f04206db7ecc7590c4fa48b86b7c71f05d142955e63c10cf1fc25f",
-  "size": 2489358,
-  "notes": "Fix status bar staying stuck on Verifying RSA-SHA256 signature after update check finishes"
+  "sha256": "e699d976016bd837c720c1afbf5f987c367b6bb18f1633eeb0111121c3f4a071",
+  "size": 2491605,
+  "notes": "Align weekly Nuke Codes neatly underneath each silo name (ALPHA, BRAVO, CHARLIE)"
  }
 }
