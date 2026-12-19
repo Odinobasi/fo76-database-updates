@@ -1,11 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.19.0919",
- "lastUpdated": "2026-12-19 09:19 AM ET",
+ "dataVersion": "2026.12.19.0942",
+ "lastUpdated": "2026-12-19 09:42 AM ET",
  "patch": "Update 72: World Pets (Dec 2026) \u2014 Season 27: You're S.P.E.C.I.A.L.",
  "data": {
   "url": "fo76_data.json",
-  "sha256": "346ba44ccb7f3b7100ed596c130061cbabfbfca3f775b97a5dffdb41d26a39e6",
-  "size": 1968866
+  "sha256": "581cb2aa46ddda45b954465a05aa5f77a96b90efcaa4d6336bba3ed87786436c",
+  "size": 1974112
+ },
+ "app": {
+  "version": "1.2.5",
+  "url": "FO76_VaultTec_Database.zip",
+  "sha256": "8ed417505bf39368a256cb0a86cb85630111818af0276c3684e008a7778ffe66",
+  "size": 2498051,
+  "notes": "Add Credits tab (Program Created by: Odinobasi + all webpage & online database sources) and Random-Encounter Rare Traders farming routes (Scavenger Trader, Traveling Responder Vendor Bot, Grahm)"
  }
 }
