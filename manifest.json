@@ -9,10 +9,10 @@
   "size": 2007587
  },
  "app": {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "8ed417505bf39368a256cb0a86cb85630111818af0276c3684e008a7778ffe66",
-  "size": 2498051,
-  "notes": "Add Credits tab (Program Created by: Odinobasi + all webpage & online database sources) and Random-Encounter Rare Traders farming routes (Scavenger Trader, Traveling Responder Vendor Bot, Grahm)"
+  "sha256": "ca6d8c9edc5e20bf736d2f173d4225eb502ad5e001c9eedebfac4a1bfb59f2d2",
+  "size": 2499510,
+  "notes": "Remember the main window's last size, maximized state and monitor position between launches, and keep it on a visible screen if a monitor was unplugged"
  }
 }
