@@ -9,10 +9,10 @@
   "size": 2007374
  },
  "app": {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "578f8ad92440d7994838f9f9b4e0592db473f5e81d110c2ac774d8483a843c86",
-  "size": 2595615,
-  "notes": "F6 and the 'Check GitHub for Database & App Updates (F6)' button now show immediate feedback: 'Checking GitHub for updates...' in the status bar and on the button, then a clear result. When you are up to date it says 'You are up to date (App v1.3.4 \u00b7 Data ...)' in the status bar, on the Patch & Updates tab, and in a confirmation dialog; a newer app version offers to download and install; failures show the exact reason. Update checks bypass the GitHub 5-minute cache. Daily & Weekly: 'Refresh Live' no longer wipes the weekly ALPHA/BRAVO/CHARLIE nuke codes to -------- and now refreshes them from NukaCrypt."
+  "sha256": "b96452efdb0ee5a8169609d32579c50587c968ea32ac85b53d42026ead826614",
+  "size": 2616342,
+  "notes": "New live Atomic Shop Tracker inside the Vendors & Currencies tab: switch between [ Atomic Shop (Live) ] and [ Vendors & Currencies ]. Shows today's 24-hour daily deal with a live countdown until it expires at 12:00 PM ET, every currently available 24-hour deal, free / Fallout 1st monthly item and weekly Featured Offer with time remaining, and upcoming daily deals and Featured Offers with release time (your local time) and countdown until release. Filters: All, 24-Hour Deals, Featured, Upcoming. Source: Bethesda's official monthly Atomic Shop update (plus next month near month end), with Nuka Knights as fallback and a local cache for offline use. Checks when the tab opens, every 30 minutes, and right after each 12:00 PM ET daily flip, plus a Refresh Atomic Shop button. Also fixes a clipped long challenge title on Daily & Weekly at narrow widths."
  }
 }
