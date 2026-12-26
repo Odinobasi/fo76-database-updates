@@ -9,10 +9,10 @@
   "size": 2007587
  },
  "app": {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "4ea147961d7b4d7ca7c1b2e30dfa0f76be81a5900e860b328053bcabef5b5865",
-  "size": 2577977,
-  "notes": "Tab labels now show in full: Daily & Weekly, Vendors & Currencies, and Patch & Updates. Tab buttons are measured for their full single-line text including the ampersand, with extra width and height, and the tab strip wraps onto another row instead of squeezing labels. Button layout checks now catch text that wraps onto a hidden second line."
+  "sha256": "509855c0e5322b1588bbe27e8b21118eb123b4ae4da1b16bc43dc3abd4098f86",
+  "size": 2582200,
+  "notes": "The custom Vault-Tec gear icon is now built into FO76_VaultTec_Database.exe and the window itself, so Windows Explorer, the taskbar, shortcuts, and the title bar show it automatically with no manual icon assignment. All fonts, graphics, and the icon are contained inside the program, and the shareable zip now includes a README.txt for easy sharing."
  }
 }
