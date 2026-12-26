@@ -9,10 +9,10 @@
   "size": 2007587
  },
  "app": {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "97c7b026ede13459bacc2cd0db9c4272f9d8ac4c8e4ff857e49ca1cd4b207159",
-  "size": 2576852,
-  "notes": "Pip-Boy 3000 CRT visual overhaul with Green/Amber/Vault-Tec Blue phosphor themes (saved in settings.json), plus 5 new QoL tabs: In-App Fallout 76 Wiki (fallout.wiki / fallout.fandom.com), Live Nuke Codes + Minerva 24-List Schedule + Reset Countdowns, 1-to-4-Star Legendary Mod Tracker with persistent Learned checkboxes, Junk & Resource Farming Guide (with Farming Routes), and Invent-O-Matic-Stash / CSV Stash Dump Analyzer. Preserves saved window placement and Server Status tab, with zero layout clipping across all 12 tabs at 900x600, 1080x700 and 1440x900."
+  "sha256": "4ea147961d7b4d7ca7c1b2e30dfa0f76be81a5900e860b328053bcabef5b5865",
+  "size": 2577977,
+  "notes": "Tab labels now show in full: Daily & Weekly, Vendors & Currencies, and Patch & Updates. Tab buttons are measured for their full single-line text including the ampersand, with extra width and height, and the tab strip wraps onto another row instead of squeezing labels. Button layout checks now catch text that wraps onto a hidden second line."
  }
 }
