@@ -9,10 +9,10 @@
   "size": 2007489
  },
  "app": {
-  "version": "1.3.7",
+  "version": "1.3.8",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "2686843486855f903e8eec53e5b68d337940622a777874ddf82f1487668f82e9",
-  "size": 2651562,
-  "notes": "Fixes silo nuke codes sometimes differing between Daily & Weekly and Live / Resets. Both tabs now read from one shared live NukaCrypt code store: the app fetches the live Alpha/Bravo/Charlie codes from api.nukacrypt.com in the background at launch (and when either tab is first opened), and whenever either tab refreshes, both tabs update immediately to the exact same codes without needing to click Refresh Live on Daily & Weekly. A data reload no longer reverts live codes to older bundled codes, and failed, empty or partial responses never wipe valid 8-digit codes."
+  "sha256": "835613bf9e612d7b8b5a88d4d027defd727aa65dc88919a1ca11fe3bdb415091",
+  "size": 2653973,
+  "notes": "Reordered the 13 tabs into logical groups: Items & Gear (Item Database, Legendary Mods, Stash Analyzer), World & Activities (Appalachia Map, Farming, Fishing), Live Play & Shop (Daily & Weekly, Live / Resets, Vendors & Currencies), Reference & System (Wiki, Server Status, Patch & Updates, Credits). All cross-tab jumps (Show on Appalachia Map, map loot to Item Database, vendor currency items, Ctrl+F and gamepad shortcuts, screenshots) now navigate by tab name instead of a fixed position, so they keep working with the new order."
  }
 }
