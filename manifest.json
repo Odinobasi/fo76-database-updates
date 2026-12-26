@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.26.1202",
- "lastUpdated": "2026-12-26 12:02 PM ET",
+ "dataVersion": "2026.12.26.1229",
+ "lastUpdated": "2026-12-26 12:29 PM ET",
  "patch": "Update 72: World Pets (Dec 2026) \u2014 Season 27: You're S.P.E.C.I.A.L.",
  "data": {
   "url": "fo76_data.json",
-  "sha256": "948fe45a5285c47082b1b6aadf40adff901234d92b1becb54d723a018b44e41a",
-  "size": 2007374
+  "sha256": "c3c28a072ed7b0496e6484aa6f721e59481201a8d66ba74a02a372706560abd2",
+  "size": 2007489
  },
  "app": {
-  "version": "1.3.5",
+  "version": "1.3.6",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "b96452efdb0ee5a8169609d32579c50587c968ea32ac85b53d42026ead826614",
-  "size": 2616342,
-  "notes": "New live Atomic Shop Tracker inside the Vendors & Currencies tab: switch between [ Atomic Shop (Live) ] and [ Vendors & Currencies ]. Shows today's 24-hour daily deal with a live countdown until it expires at 12:00 PM ET, every currently available 24-hour deal, free / Fallout 1st monthly item and weekly Featured Offer with time remaining, and upcoming daily deals and Featured Offers with release time (your local time) and countdown until release. Filters: All, 24-Hour Deals, Featured, Upcoming. Source: Bethesda's official monthly Atomic Shop update (plus next month near month end), with Nuka Knights as fallback and a local cache for offline use. Checks when the tab opens, every 30 minutes, and right after each 12:00 PM ET daily flip, plus a Refresh Atomic Shop button. Also fixes a clipped long challenge title on Daily & Weekly at narrow widths."
+  "sha256": "1edbbccf1929fe81fcddd1e466c4035a67b17ee380fd01c4ea909a825f162d6f",
+  "size": 2643880,
+  "notes": "New Fishing tab (13th tab) with 4 sub-views: Active Now & Local Legends (dynamic ACTIVE RIGHT NOW banner from the current date: monthly Axolotl, seasonal fish and seasonal Local Legend; all 7 Local Legends with location, region, bait, weather, rod and in-season status), Seasonal & Regional Fish (all 12 monthly Axolotls with the current month highlighted, Gold Axolotl, 4 seasonal fish with the current season highlighted, and all 8 common + 32 regional fish across 8 regions including Burning Springs, searchable and region-filterable), Fishing Guide & Challenges (getting started, rod Mk 1-4 and rod mods, bait tiers, weather, reeling tips, and Daily / Weekly / Seasonal / Lifetime fishing challenges), and Cooked Fish & Food Buffs (12 cooked fish recipes and top food buffs in 8 categories with All / Carnivore / Herbivore / Both diet filters, showing Base, Mutation x2 and Strange in Numbers x2.5 values). Bundled data now has the December 26 daily challenges and the Week of Dec 25 nuke codes. Also fixes a clipped location tip on Daily & Weekly at 900x600."
  }
 }
