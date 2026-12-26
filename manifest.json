@@ -9,10 +9,10 @@
   "size": 2007587
  },
  "app": {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "ca6d8c9edc5e20bf736d2f173d4225eb502ad5e001c9eedebfac4a1bfb59f2d2",
-  "size": 2499510,
-  "notes": "Remember the main window's last size, maximized state and monitor position between launches, and keep it on a visible screen if a monitor was unplugged"
+  "sha256": "f708f64caef97178511c82e0449e7499f1f4ccefe85ff097b06314ad10b7b109",
+  "size": 2524636,
+  "notes": "New Server Status tab: checks the official Bethesda.net Status Portal, Steam live player count, official Steam News maintenance notices, Xbox Live status and Bethesda's Bluesky feed, with one-click links for Downdetector, r/fo76, @BethesdaSupport and @Fallout. Re-checks every 60 seconds only while servers are offline, down, in maintenance or unconfirmed, and stops once they are back online; Check Status button for a manual check. Tab strip wraps and the window can be resized down to 900x600."
  }
 }
