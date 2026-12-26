@@ -9,10 +9,10 @@
   "size": 2007587
  },
  "app": {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "url": "FO76_VaultTec_Database.zip",
-  "sha256": "509855c0e5322b1588bbe27e8b21118eb123b4ae4da1b16bc43dc3abd4098f86",
-  "size": 2582200,
-  "notes": "The custom Vault-Tec gear icon is now built into FO76_VaultTec_Database.exe and the window itself, so Windows Explorer, the taskbar, shortcuts, and the title bar show it automatically with no manual icon assignment. All fonts, graphics, and the icon are contained inside the program, and the shareable zip now includes a README.txt for easy sharing."
+  "sha256": "5653cb95a801ed7c3fa7eff9c20ba77f5909b0e88726f1ccb859f4541e02e6fe",
+  "size": 2587375,
+  "notes": "Server Status tab: the Downdetector link now opens the Fallout 76 page, https://downdetector.com/status/fallout-76/, in both the source list and the quick-links bar."
  }
 }
