@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "dataVersion": "2026.12.29.1234",
- "lastUpdated": "2026-12-29 12:34 PM ET",
+ "dataVersion": "2026.12.31.1201",
+ "lastUpdated": "2026-12-31 12:01 PM ET",
  "patch": "Update 72: World Pets (Dec 2026) \u2014 Season 27: You're S.P.E.C.I.A.L.",
  "data": {
   "url": "fo76_data.json",
-  "sha256": "a50ac5f5b0b8ee8c92cc7a3b68872d408d000f2dd3b12fdfd0d820b8f82df12c",
-  "size": 2026814
+  "sha256": "07d53d196ad901809c8af97b3ade4aa322f67a38811fb2cd6794af7f3a2c7ced",
+  "size": 2023104
  },
  "app": {
   "version": "1.3.10",
